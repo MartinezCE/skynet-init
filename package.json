@@ -1,0 +1,28 @@
+{
+  "name": "tool-init",
+  "version": "1.0.0",
+  "description": "CLI agnóstico para inicializar CLAUDE.md y subagentes predefinidos en cualquier proyecto",
+  "main": "bin/init.js",
+  "files": ["bin", "lib", "templates"],
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "bin": {
+    "tool-init": "./bin/init.js"
+  },
+  "keywords": ["cli", "claude-code", "scaffolding", "ai-agents", "developer-tools", "spec-driven-development"],
+  "author": "Cristian Ezequiel Martinez",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MartinezCE/tool-init.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MartinezCE/tool-init/issues"
+  },
+  "homepage": "https://github.com/MartinezCE/tool-init#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

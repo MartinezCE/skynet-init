@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Artefactos generados por tool-init corriendo sobre sí misma
+# (dogfooding) — no son parte de la herramienta en sí.
+.claude/
+CLAUDE.md
+AGENTS.md
+CHECKPOINTS.md
+feature_list.json
+progress/
+specs/
+.tool-init/
