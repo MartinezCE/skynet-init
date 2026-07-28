@@ -40,7 +40,7 @@ describe("buildEstructuraTexto", () => {
       tests: null,
       isExisting: true,
     });
-    assert.match(texto, /tool-init no creó ni modificó ninguna/);
+    assert.match(texto, /skynet-init no creó ni modificó ninguna/);
   });
 
   test("cuando isExisting es false/undefined, NO agrega la nota de 'no modificado'", () => {
@@ -49,7 +49,7 @@ describe("buildEstructuraTexto", () => {
       folders: [{ path: "src", description: "Código" }],
       tests: "tests",
     });
-    assert.doesNotMatch(texto, /tool-init no creó ni modificó ninguna/);
+    assert.doesNotMatch(texto, /skynet-init no creó ni modificó ninguna/);
   });
 
   test("cuando structure.tests es null, no incluye una fila de Tests", () => {

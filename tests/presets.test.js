@@ -23,8 +23,8 @@ function validateOptionsShape(options, submenuName) {
       // Solo probamos las que no dependen de promptCustomFolders (que
       // requiere un readline real) — las identificamos porque su
       // build() no es async o resuelve sin necesitar `rl`.
-      const result = opt.build(/* rl */ undefined);
-      if (result && typeof result.then === "function") continue; // build async → se prueba aparte, requiere rl real
+      if (opt.build.constructor.name === "AsyncFunction") continue; // requiere rl real, se prueba en integración
+      const result = opt.build();
       assert.ok(result.label, `${opt.key} debe tener label`);
       assert.ok(Array.isArray(result.folders), `${opt.key} debe tener folders como array`);
       assert.ok("tests" in result, `${opt.key} debe tener la clave tests (puede ser string o null)`);

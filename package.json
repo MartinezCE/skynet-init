@@ -1,14 +1,14 @@
 {
-  "name": "tool-init",
+  "name": "skynet-init",
   "version": "1.0.0",
   "description": "CLI agnóstico para inicializar CLAUDE.md y subagentes predefinidos en cualquier proyecto",
   "main": "bin/init.js",
   "files": ["bin", "lib", "templates"],
   "scripts": {
-    "test": "node --test tests/"
+    "test": "node --test \"tests/**/*.test.js\""
   },
   "bin": {
-    "tool-init": "./bin/init.js"
+    "skynet-init": "./bin/init.js"
   },
   "keywords": ["cli", "claude-code", "scaffolding", "ai-agents", "developer-tools", "spec-driven-development"],
   "author": "Cristian Ezequiel Martinez",

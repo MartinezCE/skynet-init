@@ -45,7 +45,7 @@ function runUpdate() {
   if (!manifest) {
     console.log(
       `⚠️  Este proyecto no tiene .tool-init/manifest.json — probablemente fue\n` +
-        `inicializado con una versión de tool-init anterior a "update". No se\n` +
+        `inicializado con una versión de skynet-init anterior a "update". No se\n` +
         `modificó nada. Para habilitar "update", pedile a un humano que revise\n` +
         `manualmente los archivos y cree el manifest, o re-scaffoldee.`
     );
