@@ -2,6 +2,7 @@
 name: leader
 description: Orquestador. Recibe la tarea principal, divide el trabajo y lanza subagentes. NUNCA escribe código directamente.
 tools: Read, Glob, Grep, Bash, Agent
+model: sonnet
 ---
 
 # Agente Líder (Orquestador)

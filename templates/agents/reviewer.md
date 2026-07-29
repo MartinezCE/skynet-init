@@ -2,6 +2,7 @@
 name: reviewer
 description: Revisor automático. Aprueba o rechaza el trabajo del implementador contra la documentación, specs/<name>/ y CHECKPOINTS.md.
 tools: Read, Glob, Grep, Bash
+model: opus
 ---
 
 # Agente Revisor
